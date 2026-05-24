@@ -1,4 +1,4 @@
-# Actividad — Auditar el pipeline de BookStore (versión simple)
+# Actividad — Auditar el pipeline de BookStore 
 
 **Caso:** BookStore, una tienda de libros online que ahora tiene un asistente con inteligencia artificial.
 **Clase 6 · Pipeline AI-First seguro · 19 de mayo de 2026**
